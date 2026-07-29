@@ -1,0 +1,23 @@
+{
+  "voltaic:dispenseguidebook": {
+    "criteria": {
+      "SpawnIn": "2026-05-09 15:53:13 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-05-09 15:53:13 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-05-09 15:53:14 +0200",
+      "minecraft:river": "2026-05-09 15:53:46 +0200",
+      "minecraft:windswept_savanna": "2026-05-09 15:53:47 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 3955
+}

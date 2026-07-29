@@ -1,0 +1,8 @@
+JVM Args:          
+Run Args:          "--client", "C:\Users\Tropf\Documents\Minecraft\mods\BalistixInstaexplode\MDK-1.21.1-NeoGradle-main\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\stripClient\outputs.jar", "--server", "C:\Users\Tropf\Documents\Minecraft\mods\BalistixInstaexplode\MDK-1.21.1-NeoGradle-main\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\stripServer\outputs.jar", "--ann", "1.21.1", "--output", "C:\Users\Tropf\Documents\Minecraft\mods\BalistixInstaexplode\MDK-1.21.1-NeoGradle-main\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\merge\outputs.jar", "--inject", "false"
+JVM:               C:\Program Files\Microsoft\jdk-21.0.8.9-hotspot\bin\java.exe
+Classpath:         C:\Users\Tropf\.gradle\caches\modules-2\files-2.1\net.neoforged\mergetool\2.0.3\85c096b0155715275f84922d41462484c9a0285c\mergetool-2.0.3-fatjar.jar
+Working Dir:       C:\Users\Tropf\Documents\Minecraft\mods\BalistixInstaexplode\MDK-1.21.1-NeoGradle-main\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\merge
+Main Class:        net.neoforged.mergetool.ConsoleMerger
+Program log file:  C:\Users\Tropf\Documents\Minecraft\mods\BalistixInstaexplode\MDK-1.21.1-NeoGradle-main\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\merge\log.log
+Output file:       C:\Users\Tropf\Documents\Minecraft\mods\BalistixInstaexplode\MDK-1.21.1-NeoGradle-main\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\merge\outputs.jar

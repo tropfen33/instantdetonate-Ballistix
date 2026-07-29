@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="instantdetonate"
+version="1.0.0"
+displayName="Instant Detonate"
+description='''
+Makes Ballistix explosives detonate instantly.
+'''
+
+[[dependencies.instantdetonate]]
+modId="neoforge"
+type="required"
+versionRange="[21,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.instantdetonate]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
